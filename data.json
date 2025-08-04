@@ -1,0 +1,6 @@
+{
+  "fadeLengthSeconds": 3,
+  "fadeDelaySeconds": 1,
+  "enabled": false,
+  "sprintLengthMinutes": 1
+}

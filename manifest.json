@@ -1,0 +1,10 @@
+{
+  "id": "wolf-writer",
+  "name": "Wolf Writer",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "A writing plugin inspired by Hemingway and Dangerous modes where text fades when not actively writing.",
+  "author": "A.R. Jones",
+  "authorUrl": "https://portfolio.abature.studio",
+  "isDesktopOnly": false
+} 

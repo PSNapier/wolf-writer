@@ -1,0 +1,17 @@
+/* Wolf Writer Plugin Styles */
+
+/* Text fading styles - transition duration will be set dynamically via JavaScript */
+.wolf-writer-fade {
+  opacity: 0;
+  transition: opacity var(--wolf-writer-fade-duration, 0.5s) ease-in-out;
+}
+
+.wolf-writer-active {
+  opacity: 1;
+  transition: opacity var(--wolf-writer-fade-duration, 0.2s) ease-in-out;
+}
+
+/* Test styling - teal text when Wolf Writer is active */
+.cm-editor[style*="--wolf-writer-active: true"] .cm-content {
+  color: teal !important;
+}

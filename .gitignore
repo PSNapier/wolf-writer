@@ -1,0 +1,17 @@
+# Obsidian plugin development
+node_modules/
+.DS_Store
+*.log
+
+# Build artifacts
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+Thumbs.db 
